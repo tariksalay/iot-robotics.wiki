@@ -2,3 +2,6 @@ UV sensor is designed to be exposed to UV light. So, it is a good idea to use it
 
 GitHub Link:
 https://github.com/tariksalay/IoT-Robotics/tree/master/ICP-3
+
+
+![](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-3/Documentation/DHT22-PinOut.jpg)
