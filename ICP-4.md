@@ -1,7 +1,7 @@
  # **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
 # **1)Introduction.-**<br/>
 
-For this fourth project our group was conform of 3 students(Luis Usseglio, Tonderia Kambarami, and Bader Reed). The project consisted of creating an Android app development to turn on and off a LED light with Arduino.
+For this fourth project our group was conform of 3 students(Tarik Salay, Mikaela Cubon, and Osama Alhaiki). The project consisted of creating an Android app development to turn on and off a LED light with Arduino.
 
 # **2)Objectives.-**<br/>
 • Connect a Blutooth sensor and a LED with Arduino.<br/>
@@ -36,10 +36,6 @@ None.
 <br/>![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/image3.jpg)<br/>
 
 <br/>![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/image4.jpg)<br/>
-
-# **Project Video:**<br/>
-
-[![ Link for Video Project](https://img.vimeo.com/vi/VID/0.jpg)](https://vimeo.com/360008019)
 
 # **8)Conclusion.-**<br/>
 
