@@ -25,14 +25,7 @@ It was my first time using Arduino after almost 4 years, even though class sound
 # **6)Parameters**<br/>
 None.
 # **7)Evaluation**<br/>
-**Photos of our code can be found below.**
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/Arduino%20Source%20Code.png)
-
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/MIT%20inventor%20CODE.png)
-
-![](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-4/Documentation/screenshot.jpg)
-
-<br/>**Images of our set up and how we connected the Arduino board and the breadboard with the resistors and switcher can be found below.**<br/><br/>
+Images of our set up and how we connected the Arduino board and the breadboard with the resistors and switcher can be found below.
 
 [Video](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-1/Documentation/Video.MP4)
 ![1](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-1/Documentation/IMG_6039.JPG)
