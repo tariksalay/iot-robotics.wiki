@@ -2,6 +2,7 @@
 # **1)Introduction**<br/>
 
 This is the first project for group which includes Tarik Salay, Mikaela Cubon, and Osama Alhaiki. 
+[GitHub Link](https://github.com/tariksalay/IoT-Robotics/tree/master/ICP-1)
 
 # **2)Objectives**<br/>
 It is a basic IoT project where you are going to design and program the circuit as follows:
