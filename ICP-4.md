@@ -4,7 +4,7 @@
 This is the fourth project for group which includes Tarik Salay, Mikaela Cubon, and Osama Alhaiki. The project consisted of creating an Android app development to turn on and off a LED light with Arduino.
 
 # **2)Objectives**<br/>
-• Connect a Blutooth sensor and a LED with Arduino.<br/>
+• Connect a Bluetooth sensor and a LED with Arduino.<br/>
 • Display the results in android app develop using MIT App inventor.<br/>
 • Generate notification if cellphone is connected or not to Bluetooth.<br/>
 • Control LED power on and off from app.<br/>
