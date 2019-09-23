@@ -31,6 +31,12 @@ We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 com
 
 # **4)Workflow**<br/>
 
+wire the heartbeat sensor, make sure it is on
+wire the lcd
+confirm lcd displays a heartbeat
+wire the wifi module, confirm connection
+transfer hearbeat sensor data through the wifi module
+collect ehe hearbeat sensor data through thinkspeak
 
 # **5)Circuit Diagram.-**<br/>
 
