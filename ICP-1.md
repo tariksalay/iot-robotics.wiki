@@ -33,7 +33,7 @@ Images of our set up and how we connected the Arduino board and the breadboard w
 ![3](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-1/Documentation/IMG_6041.JPG)
 ![4](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-1/Documentation/IMG_6043.PNG)
 
-[Video Link:](https://vimeo.com/355772347)
+[Video Link at Vimeo](https://vimeo.com/355772347)
 
 # **8)Conclusion**<br/>
 
