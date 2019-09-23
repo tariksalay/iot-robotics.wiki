@@ -21,7 +21,7 @@ It was my first time using Arduino after almost 4 years, even though class sound
 
 # **5)Circuit Diagram.-**<br/>
 
-![](https://github.com/luiper79/cs-490-5-Iotrobotics/blob/master/ICP4/Documents/Circuit%20Diagram.png)
+![](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-1/Documentation/1.jpg)
 
 # **6)Parameters**<br/>
 None.
