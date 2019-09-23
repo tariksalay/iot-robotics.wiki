@@ -1,8 +1,8 @@
  # **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
 # **1)Introduction**<br/>
 
-This is the first project for group which includes Tarik Salay, Mikaela Cubon, and Osama Alhaiki. 
-[GitHub Link](https://github.com/tariksalay/IoT-Robotics/tree/master/ICP-1)
+This is the third project for group which includes Tarik Salay, Mikaela Cubon, and Osama Alhaiki. 
+[GitHub Link](https://github.com/tariksalay/IoT-Robotics/tree/master/ICP-3)
 
 # **2)Objectives**<br/>
 These project consisted of three parts and a bonus part as follow below:
@@ -41,6 +41,11 @@ None.
 # **7)Evaluation**<br/>
 
 ![1](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-3/Documentation/DHT22-PinOut.jpg)
+![2](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-3/Documentation/Schemetics.jpg)
+![3](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-3/Documentation/Sketch.jpg)
+![4](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-3/Documentation/Sketch.png)
+![5](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-3/Documentation/Temperature.jpg)
+![6](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-3/Documentation/schematics_2.jpg)
 
 # **8)Conclusion**<br/>
 
@@ -48,7 +53,3 @@ Reading the temperature with Arduino was easy. We were reading the data from Ard
 
 
 
-
-
-
-[GitHub Link](https://github.com/tariksalay/IoT-Robotics/tree/master/ICP-3)
