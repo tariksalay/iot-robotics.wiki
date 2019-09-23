@@ -33,6 +33,8 @@ Images of our set up and how we connected the Arduino board and the breadboard w
 ![3](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-1/Documentation/IMG_6041.JPG)
 ![4](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-1/Documentation/IMG_6043.PNG)
 
+[Video Link:](https://vimeo.com/355772347)
+
 # **8)Conclusion**<br/>
 
 We had to change the code, each pinmode was a diffent bulb and by setting their value HIGH or LOW you can turn them on or off. So, first I made the red bulb high rest low, delay for some time, yellow and finally green for the same thing. Last part was to make it go forever because it was stopping after going once. After adding start and goto start it was running as a loop.
