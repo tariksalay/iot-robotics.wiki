@@ -1,20 +1,17 @@
-ICP 5
-Welcome to the CS-490-5/IoT-Robotics Wiki
-1)Introduction
-This is the sixth project for group 2 which includes
-Tarik Salay: https://github.com/tariksalay
-Mikaela Cubon : https://github.com/M1K43L4
-Osama Alhaiki: https://github.com/oalhaiki
+# **Welcome to the CS-490-5/IoT-Robotics Wiki**<br/>
+# **1)Introduction**<br/>
 
-2)Objectives
-- Perform all examples that are taught during the lecture.
-- Create a node-red flow of your choice which should combine all the flows that are done during lecture-4 and lecture-5. The use case designed should be usable and must make sense at the end of deployments. Include all theflows e.g RBE, HTTP, Weather, Change etc
+This is the sixth project for group which includes Tarik Salay, Mikaela Cubon, and Osama Alhaiki. 
+[GitHub Link](https://github.com/tariksalay/IoT-Robotics/tree/master/ICP-6)
 
-3)Approaches/Methods
-- [NodeRed Server](http://127.0.0.1:1880/)
-- [NodeRed Guide](http://noderedguide.com/)
+# **2)Objectives**<br/>
+• Perform all examples that are taught during the lecture.
+• Create a node-red flow of your choice which should combine all the flows that are done during lecture-4 and lecture-5. The use case designed should be usable and must make sense at the end of deployments. Include all theflows e.g RBE, HTTP, Weather, Change etc
 
-4)Workflow & Evaluation
+# **3)Approaches/Methods**<br/>
+[NodeRed Server](http://127.0.0.1:1880/)  [NodeRed Guide](http://noderedguide.com/)
+
+# **4)Workflow**<br/>
 - Switch Node: A random number generator
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-6/Documentation/Screenshot%20(9).png)
 - Change Node: Change the contents of a message
@@ -30,6 +27,5 @@ Osama Alhaiki: https://github.com/oalhaiki
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-6/Documentation/Screenshot%20(14).png)
 ![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-6/Documentation/Screenshot%20(13).png)
 
-
-5)Conclusion
-This ICP further developed our understanding of node red. We were able to complete all the tasks on this ICP, outside of combining them into a giant flow. 
+# **5)Conclusion**<br/>
+This ICP further developed our understanding of node red. We were able to complete all the tasks on this ICP, outside of combining them into a giant flow.
