@@ -23,13 +23,13 @@ An API Key from [Open Weather](https://home.openweathermap.org/users/sign_in) wa
 
 - Editing the flow
 The flows built for the email and twitter updates were very similar, with a function node being added in.
-![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-5/Documentation/Screenshot%20(4).png)
-![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-5/Documentation/Screenshot%20(5).png)
+![](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-5/Documentation/ss4.PNG)
 
 # **5)Evaluation**<br/>
 Images of our final outcome
-![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-5/Documentation/Screenshot%20(1).png)
-![](https://github.com/M1K43L4/IoT-Robotics/blob/master/ICP-5/Documentation/Screenshot%20(2).png)
+![](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-5/Documentation/ss1.PNG)
+![](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-5/Documentation/ss2.PNG)
+
 [Video Link at Vimeo](https://vimeo.com/355772347)
 
 # **8)Conclusion**<br/>
