@@ -1,4 +1,4 @@
-##CS5590 LAB1
+## CS5590 LAB1
 
 # **i)Introduction**<br/>
 
