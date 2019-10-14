@@ -1,3 +1,2 @@
- # **Welcome to the CSEE5590/490: Python and Deep Learning Applied Programming Learning Wiki**<br/>
-## Check ICPs for further information
-### Contact me at tariksalay@gmail.com
+# **Welcome to the CSEE5590/490: Internet of Things / Robotics Wiki **<br/>
+## Contact me at tariksalay@gmail.com
