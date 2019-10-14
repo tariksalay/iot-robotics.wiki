@@ -25,8 +25,8 @@ Mark : [ (‘Maths’, 100), (‘Social’, 95)]
 }
 
 3)	Write a python program to create any one of the following management systems. 
-1. Airline Booking Reservation System (e.g. classes Flight, Person, Employee,   Passenger etc.)
-2. Library Management System(eg: Student, Book, Faculty, Department etc.)
+a. Airline Booking Reservation System (e.g. classes Flight, Person, Employee,   Passenger etc.)
+b. Library Management System(eg: Student, Book, Faculty, Department etc.)
 
 
 4)	Go to https://scikit-learn.org/stable/modules/clustering.html#clustering and fetch comparison of the clustering algorithms in scikit-learn.
