@@ -3,7 +3,7 @@
 # **i)Introduction**<br/>
 
 This is the first lab assignment by Tuyen Vu and Tarik Salay
-[GitHub Link to repository](https://github.com/tariksalay/Deep-Learning)
+[Repository](https://github.com/tariksalay/Deep-Learning)
 
 # **ii)Objectives**<br/>
 
