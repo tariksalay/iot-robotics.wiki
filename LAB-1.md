@@ -7,7 +7,7 @@ This is the first lab assignment by Tuyen Vu and Tarik Salay
 
 # **ii)Objectives**<br/>
 
-#Lab Assignment:
+# Lab Assignment:
 
 1)	Write a program to find a longest substring without repeating characters from a given string input from the console.
 Sample Input: ‘ababcdxa’
