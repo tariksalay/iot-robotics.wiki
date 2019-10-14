@@ -61,13 +61,13 @@ h. Print the concatenated result
 # **iv)Workflow**<br/>
 
 
-# **v)Circuit Diagram.-**<br/>
+# **v)Datasets**<br/>
 
 ![]()
 
 # **vi)Parameters**<br/>
 
-# **vii)Evaluation**<br/>
+# **vii)Evaluation & Discussions**<br/>
 Images 
 
 [Video]()
