@@ -1,5 +1,3 @@
- # **Welcome to the CSEE5590/490: Python and Deep Learning Applied Programming Learning Wiki**<br/>
-
 # **i)Introduction**<br/>
 
 This is the first lab assignment by Tuyen Vu and Tarik Salay
