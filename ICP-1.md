@@ -19,7 +19,7 @@ We used a bread board to connect the 3 LEDs and switch to the Arduino, all 4 com
 # **4)Workflow**<br/>
 It was my first time using Arduino after almost 4 years, even though class sounded scary I've enjoyed it so much. I have been coding for long time but I never was able to see  my code “living”. So, at first we made the connections of the cable as we saw in the word document picture and it did not work. Later we figured it out that resistors were upside down. Then professor asked us to make the light bulbs blink like they do with the traffic lights, and that part more fun for me. 
 
-# **5)Circuit Diagram.-**<br/>
+# **5)Circuit Diagram**<br/>
 
 ![](https://github.com/tariksalay/IoT-Robotics/blob/master/ICP-1/Documentation/1.jpg)
 
