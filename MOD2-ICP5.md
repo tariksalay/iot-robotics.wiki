@@ -8,18 +8,7 @@ The objective is to use the robot chassis to create a moving robot, motion senso
 
 
 # **3)Approaches/Methods.-**<br/>
-**Flask Application**<br/>
-We used flask as our application framework because its Python based, which allows for easier integration with the TensorFlow/Pytorch. The Flask application opens to the main page where the user can upload audio segments to their application using the set of functions below:
-
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP2/Documentation/MainPage_PlotWaves.PNG)
-
-The functions break the audio file down into smaller segments, then turns them into waveform plots. Which are then passed to the machine learning backend of the application. Flask set up is as follows:
-
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP2/Documentation/FlaskSetUp.PNG)
-![](https://github.com/luiper79/CS-490-5-Iot-Robotics/blob/master/MOD2-ICP2/Documentation/MainFlaskRoutes.PNG)
-
-**Machine Learning**<br/>
-We used the VGG-19 pretrained model and trained it using the Respiratory Sound Database provided by Kaggle. With this model we pass the wav plots from the flask app into the model and run classification to get an estimated value. The functions required for machine learning are found below.
+![]()
 
 # **4)Workflow.-**<br/>
 
@@ -42,4 +31,4 @@ While we successfully created an application which could do audio classification
 ![]()
 
 # **8)Conclusion.-**<br/>
-Also if time was permitted i would have improved the audio streaming technology to streamline with the Stethoscope 01. While we had working code we were unable to combine it into the application. Also adding CSS to make the application look nicer was on our to do list but never got around to doing. Below you will see the output of our code. Whereby the audio segment is uploaded, analyzed by the machine learning algorithm then outputs an accuracy score. As well as prints out a full classification report.
+We had problem with one of the wheels and power-related issues. After we were able to solve them and making sure the code is working, navigating with the app needed some troubleshoot. At overall, it was hard yet informative project. Since this project has motion sense embedded, it is open to any kind of improvement. You can develop more on it to add other features as needed, or just to make it more fancy!
