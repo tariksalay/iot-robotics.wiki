@@ -16,7 +16,8 @@ The objective is to use the robot chassis to create a moving robot, motion senso
 
 # **4)Workflow**<br/>
 MIT App Developer
-![MIT](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/Capture.PNG)
+
+![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/Capture.PNG)
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/Capture2.PNG)
 
 
