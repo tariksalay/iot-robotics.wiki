@@ -20,10 +20,12 @@ MIT App Developer
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/Capture.PNG)
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/Capture2.PNG)
 
-Camera
-![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/sensor%20(1).png)
+Camera Configuration + Code
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/sensor%20(2).png)
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/sensor%20(3).png)
+
+Some cute images
+![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/sensor%20(1).png)
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/sensor%20(4).png)
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/sensor%20(5).png)
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/sensor%20(6).png)
