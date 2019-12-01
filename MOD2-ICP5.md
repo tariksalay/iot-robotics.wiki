@@ -12,9 +12,10 @@ The objective is to use the robot chassis to create a moving robot, motion senso
 
 # **4)Workflow**<br/>
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3972.jpg)
-![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3973.jpg)
+![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3973.JPG)
+
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3974.jpg)
-![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3975.jpg)
+![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3975.JPG)
 
 # **5)Circuit Diagram**<br/>
 
@@ -24,7 +25,7 @@ None.
 None.
 
 # **7)Evaluation**<br/>
-We had problem with one of the wheels and power-related issues. After we were able to solve them and making sure the code is working, navigating with the app needed some troubleshoot. At overall, it was hard yet informative project. Since this project has motion sense embedded, it is open to any kind of improvement. You can develop more on it to add other features as needed, or just to make it more fancy!
+We had problem with one of the wheels and power-related issues. After we were able to solve them and making sure the code is working, navigating with the app needed some troubleshoot. At overall, it was hard yet informative project. Since this project has motion sense embedded, it is open to any kind of improvement. You can develop more on it to add other features as needed, or just to make it fancier!
 
 **A photo of our code can be found below.**
 
