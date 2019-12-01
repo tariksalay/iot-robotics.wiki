@@ -9,13 +9,16 @@ The objective is to use the robot chassis to create a moving robot, motion senso
 
 # **3)Approaches/Methods**<br/>
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3971.jpg)
-
-# **4)Workflow**<br/>
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3972.jpg)
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3973.JPG)
-
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3974.jpg)
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3975.JPG)
+
+# **4)Workflow**<br/>
+![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/code1.png)
+![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/code2.png)
+![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/code3.png)
+
 
 # **5)Circuit Diagram**<br/>
 
