@@ -25,7 +25,7 @@ None.
 None.
 
 # **7)Evaluation**<br/>
-We had problem with one of the wheels and power-related issues. After we were able to solve them and making sure the code is working, navigating with the app needed some troubleshoot. At overall, it was hard yet informative project. Since this project has motion sense embedded, it is open to any kind of improvement. You can develop more on it to add other features as needed, or just to make it fancier!
+We had problem with one of the wheels and power-related issues. After we were able to solve them and making sure the code is working, navigating with the app needed some troubleshoot.
 
 **A photo of our code can be found below.**
 
@@ -38,3 +38,4 @@ We had problem with one of the wheels and power-related issues. After we were ab
 ![]()
 
 # **8)Conclusion**<br/>
+At overall, it was hard yet informative project. Since this project has motion sense embedded, it is open to any kind of improvement. You can develop more on it to add other features as needed, or just to make it fancier!
