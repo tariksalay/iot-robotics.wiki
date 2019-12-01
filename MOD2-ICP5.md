@@ -28,7 +28,9 @@ We had problem with one of the wheels and power-related issues. After we were ab
 
 **A photo of our code can be found below.**
 
-![]()
+![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/code1.png)
+![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/code2.png)
+![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/code3.png)
 
 # **Project Video:**<br/>
 
