@@ -13,6 +13,7 @@ The objective is to use the robot chassis to create a moving robot, motion senso
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3973.JPG)
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3974.jpg)
 ![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3975.JPG)
+![](https://github.com/tariksalay/iot-robotics/blob/master/MOD2-ICP5/Documentation/IMG_3976.JPG)
 
 # **4)Workflow**<br/>
 MIT App Developer
@@ -50,7 +51,8 @@ We had problem with one of the wheels and power-related issues. After we were ab
 
 # **Project Video:**<br/>
 
-![]()
+![](https://vimeo.com/376704990)
+![](https://vimeo.com/376705262)
 
 # **8)Conclusion**<br/>
 At overall, it was hard yet informative project. Since this project has motion sense embedded, it is open to any kind of improvement. You can develop more on it to add other features as needed, or just to make it fancier!
