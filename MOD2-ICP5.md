@@ -56,8 +56,7 @@ Some cute images from Raspberry Py shown below:
 
 # **Project Video:**<br/>
 
-[Video1](https://vimeo.com/376725946)<br/>
-[Video2](https://vimeo.com/376725951)
+[Video1](https://vimeo.com/376725951)
 
 # **8)Conclusion**<br/>
 At overall, it was hard yet informative project. Since this project has motion sense embedded, it is open to any kind of improvement. You can develop more on it to add other features as needed, or just to make it fancier!But at the end, we managed to meet all the requirements of the project. We have a robot car that can be controlled by an App or by a sound sensor, and we configured the Raspberry Py with python code to take pics every 2 seconds and save the photos to a file that later can be share with other applications in between the system or via the internet.
